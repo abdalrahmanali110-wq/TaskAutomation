@@ -1,0 +1,1 @@
+{"virtualbox":{"/home/vagrant/Server":{"guestpath":"/home/vagrant/Server","hostpath":"C:/Users/abood/Desktop/Uni/NSSA 220/Project Template/server","disabled":false,"__vagrantfile":true},"/vagrant":{"guestpath":"/vagrant","hostpath":"C:/Users/abood/Desktop/Uni/NSSA 220/Project Template","disabled":false,"__vagrantfile":true}}}
